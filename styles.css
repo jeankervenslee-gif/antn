@@ -1,0 +1,417 @@
+/* ======================================================= */
+/* ====== FEUILLE DE STYLE GÉNÉRALE - UNIVERSITÉ ISGEA ===== */
+/* ======================================================= */
+
+/* ----------------------------------- */
+/* 1. STYLES DE BASE ET IMAGE DE FOND */
+/* ----------------------------------- */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333; /* Couleur de texte principale */
+    background-color: #f4f4f4; /* Arrière-plan léger par défaut */
+    min-height: 100vh; 
+}
+
+/* CLASSE SPÉCIFIQUE À LA PAGE D'ACCUEIL (index.html doit avoir <body class="homepage-body">) */
+.homepage-body {
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+/* Conteneur central pour limiter la largeur du contenu */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Surcouche sombre UNIQUEMENT pour la page d'accueil */
+.overlay {
+    background-color: rgba(0, 0, 0, 0.65);
+    min-height: 100vh;
+    padding-top: 60px;
+}
+
+/* Contenu principal des pages internes (Programmes, Contact) */
+.main-content {
+    padding-top: 100px; /* Espace sous le header fixe */
+    padding-bottom: 50px;
+    min-height: calc(100vh - 120px); 
+}
+
+.page-title {
+    background-color: #004a7c;
+    color: white;
+    padding: 30px 0;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 300;
+}
+
+
+/* ----------------------------------- */
+/* 2. EN-TÊTE (HEADER & NAVIGATION)    */
+/* ----------------------------------- */
+
+header {
+    background-color: #004a7c; /* Bleu institutionnel (couleur primaire) */
+    color: white;
+    padding: 15px 0;
+    position: fixed; 
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Règle MODIFIÉE pour aligner le logo (image + texte) */
+.logo {
+    display: flex; /* Permet d'aligner l'image et le texte */
+    align-items: center; /* Centre verticalement l'image et le texte */
+    font-size: 1.5em;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+/* NOUVELLE RÈGLE : Gère la largeur et la hauteur de l'image du logo */
+.header-logo {
+    width: 80px; 
+    height: 80px; 
+    margin-right: 10px; 
+    border-radius: 50%; /* Facultatif: pour un logo rond */
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 5px 10px;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active { /* 'active' pour indiquer la page courante */
+    color: #ffcc00;
+    border-bottom: 3px solid #ffcc00; 
+}
+
+
+/* ----------------------------------- */
+/* 3. STYLES SPÉCIFIQUES À L'ACCUEIL (HERO) */
+/* ----------------------------------- */
+
+.hero {
+    text-align: center;
+    padding: 150px 20px 100px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 40px;
+    font-weight: 300;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #ffcc00; /* Jaune vif */
+    color: #004a7c; /* Texte bleu sur le bouton */
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px; /* Bouton arrondi */
+    transition: background-color 0.3s, transform 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.cta-button:hover {
+    background-color: #e0b400;
+    transform: translateY(-2px);
+}
+
+.content-section {
+    background-color: white;
+    color: #333;
+    padding: 60px 0;
+    text-align: center;
+    box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.content-section h2 {
+    color: #004a7c;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+/* ----------------------------------- */
+/* 4. STYLES SPÉCIFIQUES PROGRAMMES    */
+/* ----------------------------------- */
+
+.content-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.section-heading {
+    color: #004a7c;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 10px;
+    margin-top: 0;
+    text-align: left; /* Aligne les titres de section à gauche */
+}
+
+/* Style des cartes et icônes de programme */
+.program-card {
+    box-sizing: border-box; 
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid #ffcc00;
+    text-align: center; /* Centre le contenu de la carte */
+}
+
+.program-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.program-icon {
+    font-size: 3.5em; /* Rendre l'icône grande */
+    color: #004a7c; /* Bleu institutionnel */
+    margin-bottom: 10px;
+    margin-top: 10px;
+    display: block;
+    transition: color 0.3s;
+}
+
+.program-card:hover .program-icon {
+    color: #ffcc00; /* L'icône change de couleur au survol */
+}
+
+/* ----------------------------------- */
+/* 5. STYLES SPÉCIFIQUES CONTACT & FAQ */
+/* ----------------------------------- */
+
+.promo-bandeau {
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: #ffcc00; 
+    color: #004a7c; 
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.4em;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.promo-bandeau i {
+    font-size: 1.5em;
+    margin: 0 15px;
+}
+
+.promo-bandeau p {
+    margin: 0;
+}
+
+.contact-grid {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 30px; 
+}
+
+.form-box, .whatsapp-box {
+    width: 50%;
+    box-sizing: border-box;
+    padding: 30px;
+}
+
+/* Styles du Formulaire */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #004a7c;
+}
+
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="tel"],
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.form-box textarea {
+    resize: vertical;
+}
+
+/* Styles des Boutons WhatsApp */
+.whatsapp-box {
+    text-align: center;
+    background-color: #e6f7ff; 
+    border: 2px solid #004a7c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.whatsapp-button {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 15px 10px;
+    background-color: #25D366; 
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+.whatsapp-button i {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+.whatsapp-button:hover {
+    background-color: #128C7E;
+}
+
+/* Styles de la FAQ */
+.faq-item {
+    margin-bottom: 20px;
+    border-left: 5px solid #ffcc00;
+}
+
+.faq-question {
+    color: #004a7c;
+    font-size: 1.3em;
+    margin-top: 0;
+}
+
+.faq-answer ul {
+    list-style: disc inside;
+    padding-left: 20px;
+}
+
+.faq-answer h4 {
+    color: #333;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* ----------------------------------- */
+/* 6. PIED DE PAGE (FOOTER)            */
+/* ----------------------------------- */
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+    width: 100%;
+}
+
+/* ----------------------------------- */
+/* 7. RESPONSIVE (Adaptation Mobile)   */
+/* ----------------------------------- */
+
+@media (max-width: 992px) {
+    /* Programmes: 2 colonnes */
+    .program-grid .content-box {
+        width: 48% !important; 
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header .container {
+        padding: 10px 20px;
+    }
+
+    nav ul {
+        margin-top: 10px;
+        flex-direction: column;
+    }
+
+    nav ul li {
+        margin: 5px 0;
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5em;
+    }
+    
+    .page-title {
+        font-size: 2em;
+    }
+
+    /* Contact: empilement vertical */
+    .contact-grid {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .form-box, .whatsapp-box {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    /* Programmes: 1 colonne */
+    .program-grid .content-box {
+        width: 100% !important; 
+        min-height: auto !important;
+    }
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & FAQ - Université ISGEA</title>
+    <link rel="stylesheet" href="styles.css"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJqNlWwG6Y2c0NMT7c38C757V/0r8qXb+wS2vWwH1+A0U6o8Z+C1n8D5Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="Logo de l'Université ISGEA" class="header-logo">
+                <span>Université ISGEA</span>
+            </a>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="programmes.html">Programmes</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h1 class="page-title">Contactez-Nous et FAQ</h1>
+
+        <div class="container" style="display: block;">
+            
+            <div class="promo-bandeau">
+                <i class="fas fa-graduation-cap"></i>
+                <p>Inscrivez-vous et réclamez une demi-bourse sur la scolarité !</p>
+            </div>
+
+            <div class="contact-grid">
+                
+                <div class="form-box content-box">
+                    <h2 class="section-heading">Formulaire d'Inscription / Contact</h2>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adresse E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tel">Téléphone (WhatsApp)</label>
+                            <input type="tel" id="tel" name="tel">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Votre Message / Programme Intéressé</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-button">Envoyer le Message</button>
+                    </form>
+                </div>
+
+                <div class="whatsapp-box content-box">
+                    <h2 class="section-heading">Contact Rapide</h2>
+                    <p>Avez-vous des questions urgentes sur l'admission ou les programmes ? Contactez-nous directement via WhatsApp!</p>
+                    
+                    <a href="https://wa.me/37312859" class="whatsapp-button" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp #1 (3731 2859)
+                    </a>
+                    <a href="https://wa.me/43630341" class="whatsapp-button" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp #2 (4363 0341)
+                    </a>
+
+                    <p style="margin-top: 20px; font-weight: bold;">Heures de bureau :</p>
+                    <p>Lundi - Vendredi, 8h00 - 16h00.</p>
+                </div>
+            </div>
+            
+            <hr style="border: 1px solid #ffcc00; margin: 50px 0;">
+            
+            <h2 class="section-heading" style="width: 100%; margin-bottom: 30px;">Questions Fréquemment Posées (FAQ)</h2>
+            <div class="faq-content">
+                <div class="content-box faq-item">
+                    <h3 class="faq-question">1. Comment puis-je m'inscrire à l'université ?</h3>
+                    <p class="faq-answer">L'inscription se fait en ligne via le formulaire ci-dessus, ou en personne à notre bureau d'admission. Nous demandons une copie de votre diplôme de fin d'études secondaires (ou équivalent) et vos notes.</p>
+                </div>
+                
+                <div class="content-box faq-item">
+                    <h3 class="faq-question">2. Offrez-vous des bourses d'études ?</h3>
+                    <p class="faq-answer">Oui. Nous offrons des demi-bourses (50% de réduction) pour les 100 premiers étudiants inscrits chaque année. Veuillez nous contacter via WhatsApp ou le formulaire pour vérifier votre éligibilité.</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Université ISGEA. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
